@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "slug": "date-poll",
+  "name": "Date Poll",
+  "repository": "amerged-org/ohmyhost-template-date-poll",
+  "license": "MIT",
+  "alternativeTo": "Doodle",
+  "runtime": {
+    "mode": "edge",
+    "database": true,
+    "crons": false,
+    "freePlanCompatible": true
+  },
+  "tables": ["polls", "poll_options"],
+  "seedMigration": "migrations/20261215000001_init.sql",
+  "demoUrl": "https://tpl-polls.check.omh.st"
+}

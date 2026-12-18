@@ -1,0 +1,11 @@
+version: 1
+build:
+  install: pnpm install --frozen-lockfile --ignore-scripts
+  command: pnpm run build
+  output: dist
+runtime:
+  mode: edge
+  healthcheck: /api/health
+database:
+  enabled: true
+  migrations: migrations

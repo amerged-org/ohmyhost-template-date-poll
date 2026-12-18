@@ -1,0 +1,27 @@
+{
+  "name": "ohmyhost-template-date-poll",
+  "version": "1.0.0",
+  "private": false,
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@10.28.2",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "@ohmyhost/customer-runtime": "npm:@amerged/ohmyhost-runtime@0.1.118",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@vitejs/plugin-react": "5.0.0",
+    "typescript": "5.9.2",
+    "vite": "7.1.3",
+    "vitest": "4.1.12"
+  }
+}
